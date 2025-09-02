@@ -1,0 +1,43 @@
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: { Gmail Address }
+    password: { Gmail App Password }
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/mydb1
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database: mysql
+    database-platform: org.hibernate.dialect.MySQLDialect
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
+jwt:
+  secret-key: "370c7005cac2e7495f3ee8b6edfe98594e292da208fb21b5d58e63fe064624b3"
+currency-converter:
+  api-key: "YOUR API SECRET KEY FROM https://www.exchangerate-api.com/"
+
+
+
+#logging:
+#  level:
+#    root: DEBUG
+#    org.springframework.web: DEBUG
+#    org.hibernate: TRACE
+#    org.springframework.security: DEBUG
